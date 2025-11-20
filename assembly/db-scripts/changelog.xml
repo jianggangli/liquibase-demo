@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+
+    <!-- ========== v1.0.0 ========== -->
+    <changeSet id="001" author="jgl">
+        <sqlFile path="db-scripts/mysql/v1.0.0/001-initial-schema.sql" relativeToChangelogFile="false"/>
+    </changeSet>
+    <changeSet id="002" author="jgl">
+        <sqlFile path="db-scripts/mysql/v1.0.0/002-initial-data.sql" relativeToChangelogFile="false"/>
+    </changeSet>
+
+    <!-- Tag: v1.0.0 -->
+    <changeSet id="tag-v1.0.0" author="jgl">
+        <tagDatabase tag="v1.0.0"/>
+    </changeSet>
+
+
+    <!-- ========== v2.0.0 ========== -->
+    <changeSet id="003" author="jgl">
+        <sqlFile path="db-scripts/mysql/v2.0.0/003-initial-data.sql" relativeToChangelogFile="false"/>
+        <rollback>
+            <sqlFile path="db-scripts/mysql/v2.0.0/003_rollback.sql" relativeToChangelogFile="false"/>
+        </rollback>
+    </changeSet>
+
+    <!-- Tag: v1.0.0 -->
+    <changeSet id="tag-v2.0.0" author="jgl">
+        <tagDatabase tag="v2.0.0"/>
+    </changeSet>
+
+</databaseChangeLog>

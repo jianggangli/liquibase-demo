@@ -1,0 +1,159 @@
+[2025-11-19 15:25:19] ��Ϣ [liquibase.ui] ####################################################
+##   _     _             _ _                      ##
+##  | |   (_)           (_) |                     ##
+##  | |    _  __ _ _   _ _| |__   __ _ ___  ___   ##
+##  | |   | |/ _` | | | | | '_ \ / _` / __|/ _ \  ##
+##  | |___| | (_| | |_| | | |_) | (_| \__ \  __/  ##
+##  \_____/_|\__, |\__,_|_|_.__/ \__,_|___/\___|  ##
+##              | |                               ##
+##              |_|                               ##
+##                                                ## 
+##  Get documentation at docs.liquibase.com       ##
+##  Get certified courses at learn.liquibase.com  ## 
+##                                                ##
+####################################################
+Starting Liquibase at 15:25:19 using Java 17.0.4 (version 5.0.0 #9369 built at 2025-09-29 17:12+0000)
+[2025-11-19 15:25:19] ��Ϣ [liquibase.ui] Liquibase Version: 5.0.0
+[2025-11-19 15:25:19] ��Ϣ [liquibase.ui] 
+[2025-11-19 15:25:19] ��Ϣ [liquibase.integration] Starting command execution.
+[2025-11-19 15:25:20] ��Ϣ [liquibase.changelog] Reading from activiti.databasechangelog
+[2025-11-19 15:25:20] ��Ϣ [liquibase.lockservice] Successfully acquired change log lock
+[2025-11-19 15:25:20] ��Ϣ [liquibase.changelog] Reading from activiti.databasechangelog
+[2025-11-19 15:25:20] ��Ϣ [liquibase.lockservice] Successfully released change log lock
+[2025-11-19 15:25:21] ��Ϣ [liquibase.command] Logging exception.
+[2025-11-19 15:25:21] ��Ϣ [liquibase.ui] ERROR: Exception Details
+[2025-11-19 15:25:21] ��Ϣ [liquibase.ui] ERROR: Exception Primary Class:  RollbackFailedException
+[2025-11-19 15:25:21] ��Ϣ [liquibase.ui] ERROR: Exception Primary Reason:  Could not find tag 'v1.0.0' in the database
+[2025-11-19 15:25:21] ��Ϣ [liquibase.ui] ERROR: Exception Primary Source:  5.0.0
+[2025-11-19 15:25:21] ��Ϣ [liquibase.command] Command execution complete
+[2025-11-19 15:25:22] ���� [liquibase.integration] Could not find tag 'v1.0.0' in the database
+liquibase.exception.CommandExecutionException: liquibase.exception.RollbackFailedException: Could not find tag 'v1.0.0' in the database
+	at liquibase.command.CommandScope.lambda$execute$6(CommandScope.java:310)
+	at liquibase.Scope.child(Scope.java:223)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.command.CommandScope.execute(CommandScope.java:251)
+	at liquibase.integration.commandline.CommandRunner.call(CommandRunner.java:51)
+	at liquibase.integration.commandline.CommandRunner.call(CommandRunner.java:21)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2031)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2469)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2461)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2423)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2425)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at liquibase.integration.commandline.LiquibaseCommandLine.lambda$execute$2(LiquibaseCommandLine.java:412)
+	at liquibase.Scope.child(Scope.java:223)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.integration.commandline.LiquibaseCommandLine.lambda$execute$3(LiquibaseCommandLine.java:389)
+	at liquibase.Scope.child(Scope.java:223)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.integration.commandline.LiquibaseCommandLine.execute(LiquibaseCommandLine.java:386)
+	at liquibase.integration.commandline.LiquibaseCommandLine.main(LiquibaseCommandLine.java:105)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at liquibase.integration.commandline.LiquibaseLauncher.main(LiquibaseLauncher.java:120)
+Caused by: liquibase.exception.RollbackFailedException: Could not find tag 'v1.0.0' in the database
+	at liquibase.changelog.filter.AfterTagChangeSetFilter.oldestVersion(AfterTagChangeSetFilter.java:101)
+	at liquibase.changelog.filter.AfterTagChangeSetFilter.<init>(AfterTagChangeSetFilter.java:38)
+	at liquibase.command.core.RollbackCommandStep.run(RollbackCommandStep.java:61)
+	at liquibase.command.CommandScope.lambda$execute$6(CommandScope.java:263)
+	... 26 more
+
+[2025-11-19 15:25:22] ��Ϣ [liquibase.ui] Logs saved to D:\gitee\liquibase-demo\assembly\db-scripts\liquibase-rollback-v1.0.0.log
+[2025-11-19 15:42:49] ��Ϣ [liquibase.ui] ####################################################
+##   _     _             _ _                      ##
+##  | |   (_)           (_) |                     ##
+##  | |    _  __ _ _   _ _| |__   __ _ ___  ___   ##
+##  | |   | |/ _` | | | | | '_ \ / _` / __|/ _ \  ##
+##  | |___| | (_| | |_| | | |_) | (_| \__ \  __/  ##
+##  \_____/_|\__, |\__,_|_|_.__/ \__,_|___/\___|  ##
+##              | |                               ##
+##              |_|                               ##
+##                                                ## 
+##  Get documentation at docs.liquibase.com       ##
+##  Get certified courses at learn.liquibase.com  ## 
+##                                                ##
+####################################################
+Starting Liquibase at 15:42:49 using Java 17.0.4 (version 5.0.0 #9369 built at 2025-09-29 17:12+0000)
+[2025-11-19 15:42:49] ��Ϣ [liquibase.ui] Liquibase Version: 5.0.0
+[2025-11-19 15:42:49] ��Ϣ [liquibase.ui] 
+[2025-11-19 15:42:49] ��Ϣ [liquibase.integration] Starting command execution.
+[2025-11-19 15:42:50] ��Ϣ [liquibase.changelog] Reading from activiti.databasechangelog
+[2025-11-19 15:42:50] ��Ϣ [liquibase.lockservice] Successfully acquired change log lock
+[2025-11-19 15:42:50] ��Ϣ [liquibase.changelog] Reading from activiti.databasechangelog
+[2025-11-19 15:42:51] ��Ϣ [liquibase.lockservice] Successfully released change log lock
+[2025-11-19 15:42:51] ��Ϣ [liquibase.command] Logging exception.
+[2025-11-19 15:42:51] ��Ϣ [liquibase.ui] ERROR: Exception Details
+[2025-11-19 15:42:51] ��Ϣ [liquibase.ui] ERROR: Exception Primary Class:  RollbackFailedException
+[2025-11-19 15:42:51] ��Ϣ [liquibase.ui] ERROR: Exception Primary Reason:  Could not find tag 'v1.0.0' in the database
+[2025-11-19 15:42:51] ��Ϣ [liquibase.ui] ERROR: Exception Primary Source:  5.0.0
+[2025-11-19 15:42:51] ��Ϣ [liquibase.command] Command execution complete
+[2025-11-19 15:42:52] ���� [liquibase.integration] Could not find tag 'v1.0.0' in the database
+liquibase.exception.CommandExecutionException: liquibase.exception.RollbackFailedException: Could not find tag 'v1.0.0' in the database
+	at liquibase.command.CommandScope.lambda$execute$6(CommandScope.java:310)
+	at liquibase.Scope.child(Scope.java:223)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.command.CommandScope.execute(CommandScope.java:251)
+	at liquibase.integration.commandline.CommandRunner.call(CommandRunner.java:51)
+	at liquibase.integration.commandline.CommandRunner.call(CommandRunner.java:21)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2031)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2469)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2461)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2423)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2425)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at liquibase.integration.commandline.LiquibaseCommandLine.lambda$execute$2(LiquibaseCommandLine.java:412)
+	at liquibase.Scope.child(Scope.java:223)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.integration.commandline.LiquibaseCommandLine.lambda$execute$3(LiquibaseCommandLine.java:389)
+	at liquibase.Scope.child(Scope.java:223)
+	at liquibase.Scope.child(Scope.java:199)
+	at liquibase.integration.commandline.LiquibaseCommandLine.execute(LiquibaseCommandLine.java:386)
+	at liquibase.integration.commandline.LiquibaseCommandLine.main(LiquibaseCommandLine.java:105)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at liquibase.integration.commandline.LiquibaseLauncher.main(LiquibaseLauncher.java:120)
+Caused by: liquibase.exception.RollbackFailedException: Could not find tag 'v1.0.0' in the database
+	at liquibase.changelog.filter.AfterTagChangeSetFilter.oldestVersion(AfterTagChangeSetFilter.java:101)
+	at liquibase.changelog.filter.AfterTagChangeSetFilter.<init>(AfterTagChangeSetFilter.java:38)
+	at liquibase.command.core.RollbackCommandStep.run(RollbackCommandStep.java:61)
+	at liquibase.command.CommandScope.lambda$execute$6(CommandScope.java:263)
+	... 26 more
+
+[2025-11-19 15:42:52] ��Ϣ [liquibase.ui] Logs saved to D:\gitee\liquibase-demo\assembly\db-scripts\liquibase-rollback-v1.0.0.log
+[2025-11-19 15:43:13] ��Ϣ [liquibase.ui] ####################################################
+##   _     _             _ _                      ##
+##  | |   (_)           (_) |                     ##
+##  | |    _  __ _ _   _ _| |__   __ _ ___  ___   ##
+##  | |   | |/ _` | | | | | '_ \ / _` / __|/ _ \  ##
+##  | |___| | (_| | |_| | | |_) | (_| \__ \  __/  ##
+##  \_____/_|\__, |\__,_|_|_.__/ \__,_|___/\___|  ##
+##              | |                               ##
+##              |_|                               ##
+##                                                ## 
+##  Get documentation at docs.liquibase.com       ##
+##  Get certified courses at learn.liquibase.com  ## 
+##                                                ##
+####################################################
+Starting Liquibase at 15:43:13 using Java 17.0.4 (version 5.0.0 #9369 built at 2025-09-29 17:12+0000)
+[2025-11-19 15:43:13] ��Ϣ [liquibase.ui] Liquibase Version: 5.0.0
+[2025-11-19 15:43:13] ��Ϣ [liquibase.ui] 
+[2025-11-19 15:43:13] ��Ϣ [liquibase.integration] Starting command execution.
+[2025-11-19 15:43:14] ��Ϣ [liquibase.changelog] Reading from activiti.databasechangelog
+[2025-11-19 15:43:14] ��Ϣ [liquibase.lockservice] Successfully acquired change log lock
+[2025-11-19 15:43:14] ��Ϣ [liquibase.changelog] Reading from activiti.databasechangelog
+[2025-11-19 15:43:14] ��Ϣ [liquibase.ui] Rolling Back Changeset: db-scripts/changelog.xml::tag-v2.0.0::jgl
+[2025-11-19 15:43:14] ��Ϣ [liquibase.ui] Rolling Back Changeset: db-scripts/changelog.xml::003::jgl
+[2025-11-19 15:43:14] ��Ϣ [liquibase.ui] Rolling Back Changeset: db-scripts/changelog.xml::tag-v1.0.0::jgl
+[2025-11-19 15:43:14] ��Ϣ [liquibase.command] Rollback command completed successfully.
+[2025-11-19 15:43:15] ��Ϣ [liquibase.lockservice] Successfully released change log lock
+[2025-11-19 15:43:15] ��Ϣ [liquibase.command] Command execution complete
+[2025-11-19 15:43:15] ��Ϣ [liquibase.ui] Logs saved to D:\gitee\liquibase-demo\assembly\db-scripts\liquibase-rollback-v1.0.0.log
+[2025-11-19 15:43:15] ��Ϣ [liquibase.ui] Liquibase command 'rollback' was executed successfully.
